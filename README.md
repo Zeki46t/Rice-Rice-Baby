@@ -1,10 +1,5 @@
 # Rice-Rice-Baby
-Caelestial Shell on Pop!_OS 
-cd ~/Rice-Rice-Baby 2>/dev/null || { cd ~ && git clone https://github.com/Zeki46t/Rice-Rice-Baby.git && cd Rice-Rice-Baby; }
-mkdir -p hypr caelestia-setup/bin
-cp ~/.config/hypr/hyprland.lua hypr/
-cp ~/.local/bin/caelestia-start caelestia-setup/bin/
-cat > README.md <<'EOF'
+
 # Caelestia shell on Pop!_OS 24.04 alongside COSMIC
 
 This documents how Caelestia was installed and configured to run in a Hyprland session on Pop!_OS 24.04 (COSMIC 1.12.0). COSMIC stays the default desktop; Hyprland is an extra session chosen at the login screen.
